@@ -27,8 +27,8 @@ It will ask you if you are sure to setup a masternode. Type **Y**.
 The script will check if it runs on a supported Ubuntu version, update your system, install necessary libraries, install Compass Coin software, configure it as a cold masternode daemon and ask you for your masternode private key. If you don't have one yet, just press Enter, and a new key will be generated for you.
 
 Then you should have a script output similar to this one:
--------
 
+![Script result](https://user-images.githubusercontent.com/41554974/43073876-c1537c40-8e83-11e8-80a5-e1bf723070c2.png)
 
 The most important thing is the green line with the data you have to put into your local wallet. So let's go back to it to finalise the setup.
 
