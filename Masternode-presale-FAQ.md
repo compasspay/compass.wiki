@@ -22,8 +22,8 @@ We have considered a trust-less distributed exchange such like BISQ for our coin
 ### How can I buy masternode? Instructions?
 You tell us your intentions and get confirmation. Then you send BTC to provided address according to the confirmed price and publish your BTC transaction (if you like that) with your CSS address to receive coins. We will send you 1000 coins + 1 for masternode and also publish CSS transaction, so everyone can see we are honest.
 
-## Do you have any bonuses?
+### Do you have any bonuses?
 Yes. We offer some bonuses to 3 first buyers of masternodes. They are 15%, 10% and 5% of extra CSS coins in addition to 1000. So the 1st buyer will get 1000+150+1 coin, the 2nd - 1000+100+1, and the 3rd - 1000+50+1.
 
-## Do you have any referral program?
+### Do you have any referral program?
 Yes. If you tell us who referred you to us, we will pay 7% of your bought amount to that person plus 3% of them to you. Both win. For instance, if you buy 2 MN (2000 coins) and give us the account of a person who recommended you, we will send 2000+60+1 coins to you and 140 coins to the person who referred you. Both must have Discord accounts.
