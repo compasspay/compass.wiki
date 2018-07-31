@@ -1,0 +1,11 @@
+### Why you go for MN and POW, and there is no POS?
+Masternodes provide network services like InstantSend, PrivateSend and community governance. POW creates new blocks and secures the network. Now most new coins go for POS. POS is actually the replacement for POW miners. But unlike miners, POS stakers do not have any expenses and get coins for nothing. Getting something free means no value for that, and POS stakers usually dump coins cheap. We want to keep the value high, so there is no free coins. Either mine them and pay electricity bills, or provide useful network services by running masternodes.
+
+### Why the reward is so low?
+It is a part of fair launch explained in our roadmap and coin specs. We don't want to devalue our coin. With high rewards since start the coin cost virtually nothing. Miners getting thousands of coins daily. No any chance to get listed on exchange. But after listing the coins mined are instantly dumped. When reward is low, the coin has a real value of miner investments. It could be compared with other coins when MN costs 10000 and daily supply is 50 masternodes. We don't go this way.
+
+### So any reason to mine?
+The reward will be low until we are listed on CryptoBridge. Then it will be increased as written on the roadmap. Mining now, you should have good investment for the next stage. Estimated value will be 13 coins/block. The miner/MN share is not determined yet.
+
+### You said you sold out only 1 MN, but why 4 MNs are running?
+From 4 running masternodes we have 1 sold, 1 mined. 2 more were started by our marketing partners, who turned out to be dishonest and, in violation of the agreements, launched the masternodes before the sale was completed. We cannot stop them since we have no control on the decentralised network. But we definitely will not hire them again. Running at full reward will give such dishonest people a lot of coins that they do not deserve. But we are at the fair launch stage with low reward, and we will compensate to legitimate MN owners the amount they did not receive due to this sad fact.
